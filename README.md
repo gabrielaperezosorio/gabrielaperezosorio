@@ -6,11 +6,11 @@
 
 ### 🚀 About Me
 
-Full-Stack Developer passionate about building responsive web applications, sleek UI/UX, and robust back-end systems. Always refining my skills in modern JavaScript frameworks and database design
+Full-Stack Developer passionate about building responsive web applications, robust back-end systems, and efficient relational database schemas. Always refining my skills in modern JavaScript frameworks, API engineering, and SQL database design.
 
-🌱 &nbsp;I'm currently learning **Advanced UI animation tools (Framer Motion), AI/ML fundamentals, and honing my problem-solving on LeetCode.**  
-💬 &nbsp;Ask me about **JavaScript, React, SQL, building full-stack applications, or UI/UX design setup!**  
-⚡ &nbsp;Fun fact: **I do my own salon-quality Gel-X manicures at home, speak English and Spanish fluently (and currently learning French!), and love building custom web components from scratch!**
+🌱 **Currently Focusing On:** Building full-stack web applications, advanced SQL query optimization, and REST API development.  
+💬 **Ask me about:** JavaScript/TypeScript, React, SQL & Database Design, Node.js/Express APIs, or building custom web components!  
+⚡ **Fun fact:** I do my own Gel-X manicures at home, speak English and Spanish fluently (learning French!), and love designing clean database architectures!
 
 ### 🛠️ Tech Stack
 
